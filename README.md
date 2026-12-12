@@ -1,53 +1,31 @@
-# Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
-
-## DATE: 
-
+# Ex. No.1
+## SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
+### DATE: 30-11-2026
 ## AIM:
-###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
-###   An engine mechanism is shown. The Crank CB = 200mm and the connecting rod BA = 600mm. In the position shown, the crankshaft has a speed of 50 rad/s and an angular acceleration of 800 rad/s2
 
+### To determine & simulate the displacement & velocity analysis for the given slider crank mechanism.
+### An engine mechanism is shown. The Crank CB = 200mm and the connecting rod BA = 600mm. In the position shown, the crankshaft has a speed of 50 rad/s and an angular acceleration of 800 rad/s2
 
 ## REQUIREMENTS:
-###   ●	Mech Analyzer software.
-###   ●	Processor: Minimum 1.5 GHz
-###   ●	RAM: Minimum 512 MB
-###   ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
-###   ●	Dependencies: Microsoft .Net 2.0 framework
-###   ●	Mini Drafter.
-###   ●	Geometry instruments.
+### ● RAM: Minimum 512 MB
+### ● Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
+### ● Dependencies: Microsoft .Net 2.0 framework
 
 ## PROCEDURE:
-###  Configuration diagram
-###  Assume scale 1:10
-###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+### 1.Open the Virtual Labs website and select the Grashof Four Bar Mechanism experiment.
+### 2.Click on the Variables option and enter the required link lengths and input angle.
+### 3.Press the Play button to run the simulation and observe the mechanism movement.
+### 4.Check the position, velocity and acceleration diagrams and record the
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
-
-
-## Velocity diagram
-###  Scale: 10 m/s = 100 mm (say) 
-###  1. The fixed point C appears as a stationary point in the velocity diagram 
-###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
-###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
-###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/23ca1772-5a92-4b8b-a8bc-e149da33d297)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/d1412f9a-dcab-4433-a9a5-b5d6d19257b9)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/b703f1f3-def1-4fd9-a9da-6b5c4d57b632)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
+## results.
+<img width="937" height="729" alt="Screenshot 2026-12-12 at 8 40 10 AM" src="https://github.com/user-attachments/assets/39b010b7-eeb1-4d81-93ac-275c2d59fed6" />
 
 ## Output
+<img width="457" height="546" alt="Screenshot 2026-12-12 at 8 38 29 AM" src="https://github.com/user-attachments/assets/78135505-ba44-4805-962e-cd3a93286e96" />
 
+<img width="995" height="721" alt="Screenshot 2026-12-12 at 8 39 48 AM" src="https://github.com/user-attachments/assets/8f8b804a-93e4-4211-b3d3-ab643c95ecf6" />
 
-### Name:
-### Register Number: 
-
-## RESULT:
+## Name: Srivarshan S
+## Register Number: 26002466
+# RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
